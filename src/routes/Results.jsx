@@ -26,7 +26,7 @@ export default function Results() {
   
   if (!resultsData) {
     return (
-      <div className="card text-center">
+      <div className="card text-center mt-5">
         <div className="text-6xl mb-4">📊</div>
         <div className="text-lg font-semibold text-gray-600 mb-4">No Quiz Results Found</div>
         <div className="text-gray-500 mb-6">
